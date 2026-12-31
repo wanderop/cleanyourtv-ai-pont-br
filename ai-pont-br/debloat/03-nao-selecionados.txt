@@ -1,0 +1,11 @@
+# Lote 3: itens nao marcados pelo proprietario no checklist.
+# Mantidos por escolha: UniTV, AnyDesk, Downloader, Gerenciador de arquivos+, Chromecast, OTA
+# e TizenTube (io.gh.reisxd.tizentube.fortaleza, ativo e na dock; nao desativar).
+com.google.android.katniss
+com.google.android.tv.remote.service
+com.google.android.tts
+com.google.android.backdrop
+com.homwee.mmp.screenshare
+com.homwee.multiscreenshare
+com.homwee.mmp.fileexplorer
+com.homwee.mmp.imageplayer

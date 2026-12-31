@@ -1,0 +1,9 @@
+# Lote 2: portal, loja, ajuda, instalador silencioso, gerenciador e atualizador de apps Homwee.
+# Mantidos: com.homwee.dmt.upgrade (atualizacao de firmware), com.homwee.factory, com.homwee.synckey.
+com.homwee.aipont
+com.homwee.store
+com.homwee.help
+com.homwee.chinstallapk
+com.homwee.chtvmanager
+com.homwee.upgrade
+android.autoinstalls.config.homwee

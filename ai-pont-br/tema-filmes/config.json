@@ -1,0 +1,30 @@
+{
+    "dock_apps": [
+        "br.com.saimo.tv",
+        "com.integration.unitvsiptv",
+        "io.gh.reisxd.tizentube.fortaleza",
+        "com.android.vending",
+        "com.esaba.downloader",
+        "com.alphainventor.filemanager"
+    ],
+    "fill_dock": true,
+    "hidden_apps": [
+        "com.mediatek.wwtv.tvcenter",
+        "com.android.tv.settings",
+        "com.cltv.fast",
+        "com.mitv.gallery"
+    ],
+    "live_tv_package": "com.mediatek.wwtv.tvcenter",
+    "columns": 6,
+    "rows_below_dock": 0,
+    "dock_title": false,
+    "dock_band": false,
+    "ambient_glow": false,
+    "app_glow": false,
+    "background_color": "#000000",
+    "wallpaper": true,
+    "wallpaper_rotation_minutes": 1,
+    "wallpaper_order": "sequential",
+    "wallpaper_dim": 0,
+    "wallpaper_captions": false
+}

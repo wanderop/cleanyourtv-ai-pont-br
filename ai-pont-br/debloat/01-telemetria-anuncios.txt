@@ -1,0 +1,10 @@
+# Philco AI PONT BR (Changhong redwood, ISDB92PL, UKNV.260504.001, Android 14)
+# Lote 1: telemetria, ACR, recomendacoes, feedback, instalacoes de parceiro e FAST.
+# Desativar apenas (pm disable-user --user 0); nunca desinstalar.
+tv.anoki.acr.anokiacroptin
+com.google.android.tvrecommendations
+com.google.android.feedback
+com.android.tv.feedbackconsent
+com.google.android.partnersetup
+com.google.android.syncadapters.calendar
+com.cltv.fast
